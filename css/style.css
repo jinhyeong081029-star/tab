@@ -1,0 +1,41 @@
+.notice {
+    padding: 120px 0;
+}
+
+.notice .title {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.notice h2 {
+    font-size: 48px;
+}
+
+.notice .inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 40px
+}
+
+.notice .tab_area .tab_menu {
+    display: flex;
+}
+
+.notice .tab_area .tab_content>li button {
+    border: none;
+    background: transparent;
+}
+
+.notice .tab_area .tab_menu>li.on button {
+    background: tomato;
+}
+
+.notice .tab_area .tab content {}
+
+.notice .tab_area .tab_content>li {
+    display: none;
+}
+
+.notice .tab_area .tab_content>li.on {
+    display: block;
+}
